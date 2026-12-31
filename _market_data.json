@@ -1,47 +1,47 @@
 {
-  "update_time": "2026-12-30 15:21:16",
+  "update_time": "2026-12-31 15:30:23",
   "indices": {
     "sh000001": {
       "name": "上证指数",
-      "price": 3583.57,
-      "chg_pct": 0.59,
-      "amount": 57104723.0
+      "price": 3610.97,
+      "chg_pct": 0.76,
+      "amount": 60412151.0
     },
     "sh000300": {
       "name": "沪深300",
-      "price": 3950.52,
-      "chg_pct": 0.98,
-      "amount": 36009470.0
+      "price": 3985.8,
+      "chg_pct": 0.89,
+      "amount": 38478992.0
     },
     "sh000688": {
       "name": "科创50",
-      "price": 1217.91,
-      "chg_pct": 0.11,
-      "amount": 6318648.0
+      "price": 1238.45,
+      "chg_pct": 1.69,
+      "amount": 7052788.0
     },
     "sh000016": {
       "name": "上证50",
-      "price": 2794.98,
-      "chg_pct": 1.4,
-      "amount": 10454576.0
+      "price": 2817.38,
+      "chg_pct": 0.8,
+      "amount": 11787011.0
     },
     "sh000905": {
       "name": "中证500",
-      "price": 6311.39,
-      "chg_pct": -0.07,
-      "amount": 20449349.0
+      "price": 6444.33,
+      "chg_pct": 2.11,
+      "amount": 22977805.0
     },
     "sz399001": {
       "name": "深证成指",
-      "price": 10324.18,
-      "chg_pct": 0.06,
-      "amount": 67915868.0
+      "price": 10497.77,
+      "chg_pct": 1.68,
+      "amount": 70526047.0
     },
     "sz399006": {
       "name": "创业板指",
-      "price": 2195.34,
-      "chg_pct": -0.19,
-      "amount": 28852474.0
+      "price": 2227.2,
+      "chg_pct": 1.45,
+      "amount": 31022527.0
     }
   },
   "virtual_portfolio": {
@@ -49,88 +49,88 @@
       {
         "code": "603019",
         "name": "中科曙光",
-        "price": 80.3,
-        "chg_pct": 0.78,
+        "price": 82.52,
+        "chg_pct": 2.76,
         "cost": 93.5,
         "shares": 100,
-        "value": 8030.0,
-        "pnl": -1320.0
+        "value": 8252.0,
+        "pnl": -1098.0
       },
       {
         "code": "002185",
         "name": "华天科技",
-        "price": 12.33,
-        "chg_pct": -1.91,
+        "price": 12.52,
+        "chg_pct": 1.54,
         "cost": 21.93,
         "shares": 400,
-        "value": 4932.0,
-        "pnl": -3840.0
+        "value": 5008.0,
+        "pnl": -3764.0
       },
       {
         "code": "000063",
         "name": "中兴通讯",
-        "price": 27.0,
-        "chg_pct": -0.44,
+        "price": 28.19,
+        "chg_pct": 4.41,
         "cost": 35.79,
         "shares": 200,
-        "value": 5400.0,
-        "pnl": -1758.0
+        "value": 5638.0,
+        "pnl": -1520.0
       },
       {
         "code": "601899",
         "name": "紫金矿业",
-        "price": 24.84,
-        "chg_pct": 1.39,
+        "price": 27.05,
+        "chg_pct": 8.9,
         "cost": 27.62,
         "shares": 500,
-        "value": 12420.0,
-        "pnl": -1390.0
+        "value": 13525.0,
+        "pnl": -285.0
       },
       {
         "code": "002415",
         "name": "海康威视",
-        "price": 37.25,
-        "chg_pct": 2.53,
+        "price": 37.77,
+        "chg_pct": 1.4,
         "cost": 33.86,
         "shares": 300,
-        "value": 11175.0,
-        "pnl": 1017.0
+        "value": 11331.0,
+        "pnl": 1173.0
       },
       {
         "code": "600276",
         "name": "恒瑞医药",
-        "price": 43.79,
-        "chg_pct": 1.84,
+        "price": 44.34,
+        "chg_pct": 1.26,
         "cost": 55.36,
         "shares": 100,
-        "value": 4379.0,
-        "pnl": -1157.0
+        "value": 4434.0,
+        "pnl": -1102.0
       },
       {
         "code": "600036",
         "name": "招商银行",
-        "price": 45.29,
-        "chg_pct": 1.21,
+        "price": 44.85,
+        "chg_pct": -0.97,
         "cost": 37.55,
         "shares": 200,
-        "value": 9058.0,
-        "pnl": 1548.0
+        "value": 8970.0,
+        "pnl": 1460.0
       },
       {
         "code": "600941",
         "name": "中国移动",
-        "price": 106.86,
-        "chg_pct": 1.83,
+        "price": 106.52,
+        "chg_pct": -0.32,
         "cost": 88.42,
         "shares": 100,
-        "value": 10686.0,
-        "pnl": 1844.0
+        "value": 10652.0,
+        "pnl": 1810.0
       }
     ],
     "cash": 34351,
-    "stock_value": 66080.0,
-    "total_value": 100431.0,
-    "total_pnl": 431.0,
-    "total_pnl_pct": 0.43
+    "stock_value": 67810.0,
+    "total_value": 102161.0,
+    "total_pnl": 2161.0,
+    "total_pnl_pct": 2.16
   }
 }
